@@ -1,0 +1,35 @@
+{
+  "model_type": "MLPRegressor",
+  "model_key": "humidity",
+  "input_dim": 8,
+  "hidden_layers": [
+    30,
+    30
+  ],
+  "output_dim": 1,
+  "activation": "tanh",
+  "weight_init": "xavier_uniform",
+  "bias_init": 0.0,
+  "dtype": "float64",
+  "target": "SDHU阴极搅拌L1-01-送风湿度",
+  "input_features": [
+    "SDHU阴极搅拌L1-01-再生排风温度",
+    "SDHU阴极搅拌L1-01-再生热水开度",
+    "SDHU阴极搅拌L1-01-再生蒸汽开度",
+    "SDHU阴极搅拌L1-01-再生风温度",
+    "SDHU阴极搅拌L1-01-中效压差值",
+    "SDHU阴极搅拌L1-01-新风阀开度",
+    "SDHU阴极搅拌L1-01-新风温度",
+    "SDHU阴极搅拌L1-01-热水再热开度"
+  ],
+  "output_column": "Predicted Supply Air Humidity",
+  "final_stage": "adam+lbfgs",
+  "adam_train_loss": 0.0005396200562154239,
+  "lbfgs_train_loss": 0.0004518245809790486,
+  "random_seed": 42,
+  "train_ratio": 0.8,
+  "test_ratio": 0.2,
+  "validation_ratio": 0.0,
+  "selection_metric": "training_mse",
+  "total_params": 1231
+}

@@ -1,0 +1,107 @@
+shape: (112320, 93)
+
+=== object columns (6) ===
+SDHU阴极搅拌L1-01-通信状态 | nan=0 dash(--)=7200 nunique=3 top={1: 103409, '--': 7200, 0: 1711}
+SDHU阴极搅拌L1-01-采集状态 | nan=0 dash(--)=7200 nunique=3 top={1: 104550, '--': 7200, 0: 570}
+SDHU阴极搅拌L1-01-4#送风机启停 | nan=0 dash(--)=112320 nunique=1 top={'--': 112320}
+SDHU阴极搅拌L1-01-4#送风机报警 | nan=0 dash(--)=112320 nunique=1 top={'--': 112320}
+SDHU阴极搅拌L1-01-5#送风机启停 | nan=0 dash(--)=112320 nunique=1 top={'--': 112320}
+SDHU阴极搅拌L1-01-5#送风机报警 | nan=0 dash(--)=112320 nunique=1 top={'--': 112320}
+
+=== numeric range / const check ===
+时间                                     nan=0 nunique=112320 [datetime64[ns]]
+SDHU阴极搅拌L1-01-机组运行信号                   nan=0 nunique=2 min=0 max=1 std=0.1804 
+SDHU阴极搅拌L1-01-初效压差值                    nan=0 nunique=4787 min=0 max=106.2 std=16.6 
+SDHU阴极搅拌L1-01-初效报警                     nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-回风温度                     nan=0 nunique=943 min=0 max=28.81 std=1.227 
+SDHU阴极搅拌L1-01-回风湿度                     nan=0 nunique=2800 min=0 max=52.31 std=3.688 
+SDHU阴极搅拌L1-01-工况模式                     nan=0 nunique=4 min=0 max=3 std=1.425 
+SDHU阴极搅拌L1-01-开关机                      nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-总功率因数                    nan=0 nunique=35 min=0 max=1.82 std=0.1739 
+SDHU阴极搅拌L1-01-报警复位                     nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-排风机启停                    nan=0 nunique=2 min=0 max=1 std=0.1805 
+SDHU阴极搅拌L1-01-新风温度                     nan=0 nunique=1727 min=0 max=33.55 std=2.685 
+SDHU阴极搅拌L1-01-新风湿度                     nan=0 nunique=4187 min=0 max=65.23 std=6.974 
+SDHU阴极搅拌L1-01-新风阀开度                    nan=0 nunique=4 min=0 max=100 std=20.7 
+SDHU阴极搅拌L1-01-无功功率总计                   nan=0 nunique=1258 min=-0.29 max=26.95 std=9.893 
+SDHU阴极搅拌L1-01-无功电能电量                   nan=0 nunique=76548 min=0 max=2.735e+04 std=8744 
+SDHU阴极搅拌L1-01-有功功率总和                   nan=0 nunique=702 min=0 max=27.93 std=10.96 
+SDHU阴极搅拌L1-01-有功电能电量                   nan=0 nunique=77293 min=0 max=3.069e+04 std=9720 
+SDHU阴极搅拌L1-01-本地/远程选择                  nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-机组总报警                    nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-消防报警                     nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-热水再热开度                   nan=0 nunique=1062 min=0 max=100 std=42.02 
+SDHU阴极搅拌L1-01-电压Ua                     nan=0 nunique=1149 min=0 max=243.9 std=2.232 
+SDHU阴极搅拌L1-01-电压Uab                    nan=0 nunique=1916 min=0 max=422.8 std=3.893 
+SDHU阴极搅拌L1-01-电压Ub                     nan=0 nunique=1173 min=0 max=243.9 std=2.173 
+SDHU阴极搅拌L1-01-电压Ubc                    nan=0 nunique=2081 min=0 max=421.9 std=3.842 
+SDHU阴极搅拌L1-01-电压Uc                     nan=0 nunique=1312 min=0 max=243.8 std=2.229 
+SDHU阴极搅拌L1-01-电压Uca                    nan=0 nunique=1844 min=0 max=422.5 std=3.746 
+SDHU阴极搅拌L1-01-电流A                      nan=0 nunique=1734 min=0 max=54.73 std=21.09 
+SDHU阴极搅拌L1-01-电流B                      nan=0 nunique=1769 min=0 max=54.7 std=21.26 
+SDHU阴极搅拌L1-01-电流C                      nan=0 nunique=1792 min=0 max=55.27 std=21.24 
+SDHU阴极搅拌L1-01-电表通讯报警                   nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-相序报警                     nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-视在功率总计                   nan=0 nunique=963 min=0 max=39.41 std=14.72 
+SDHU阴极搅拌L1-01-视在电能电量                   nan=0 nunique=78514 min=0 max=4.125e+04 std=1.312e+04 
+SDHU阴极搅拌L1-01-设定一次回风阀                  nan=0 nunique=6 min=0 max=100 std=9.263 
+SDHU阴极搅拌L1-01-设定二次回风阀                  nan=0 nunique=6 min=0 max=100 std=14.6 
+SDHU阴极搅拌L1-01-设定再生排风温度                 nan=0 nunique=2 min=0 max=60 std=0.3581 
+SDHU阴极搅拌L1-01-设定再生风温度                  nan=0 nunique=3 min=0 max=130 std=4.223 
+SDHU阴极搅拌L1-01-设定新风                     nan=0 nunique=3 min=0 max=15 std=1.303 
+SDHU阴极搅拌L1-01-设定新风阀                    nan=0 nunique=3 min=0 max=80 std=9.938 
+SDHU阴极搅拌L1-01-设定温度                     nan=0 nunique=8 min=0 max=25 std=1.366 
+SDHU阴极搅拌L1-01-设定湿度                     nan=0 nunique=7 min=0 max=30 std=4.171 
+SDHU阴极搅拌L1-01-设定表冷后温度                  nan=0 nunique=4 min=0 max=12 std=1.544 
+SDHU阴极搅拌L1-01-设定送风机输出                  nan=0 nunique=4 min=0 max=90 std=24.04 
+SDHU阴极搅拌L1-01-设定风量                     nan=0 nunique=2 min=0 max=3.5e+04 std=208.9 
+SDHU阴极搅拌L1-01-转轮停转报警                   nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-转轮电机启停                   nan=0 nunique=2 min=0 max=1 std=0.1804 
+SDHU阴极搅拌L1-01-转轮电机过载报警                 nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-送风压力值                    nan=0 nunique=6999 min=0 max=2339 std=361.8 
+SDHU阴极搅拌L1-01-送风机缺风报警                  nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-送风机输出显示                  nan=0 nunique=846 min=0 max=99.95 std=15.28 
+SDHU阴极搅拌L1-01-送风温度                     nan=0 nunique=3061 min=0 max=44.84 std=7.819 
+SDHU阴极搅拌L1-01-送风湿度                     nan=0 nunique=4416 min=0 max=85.83 std=9.813 
+SDHU阴极搅拌L1-01-送风输出手动                   nan=0 nunique=2 min=0 max=1 std=0.2114 
+SDHU阴极搅拌L1-01-送风风量                     nan=0 nunique=33831 min=0 max=3.773e+04 std=6285 
+SDHU阴极搅拌L1-01-防火阀报警                    nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-除湿模式选择                   nan=0 nunique=2 min=0 max=1 std=0.00422 
+SDHU阴极搅拌L1-01-高效压差值                    nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-高效报警                     nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-通信状态                     nan=0 nunique=3 [object]
+SDHU阴极搅拌L1-01-采集状态                     nan=0 nunique=3 [object]
+SDHU阴极搅拌L1-01-1#送风机启停                  nan=0 nunique=2 min=0 max=1 std=0.1803 
+SDHU阴极搅拌L1-01-1#送风机报警                  nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-2#送风机启停                  nan=0 nunique=2 min=0 max=1 std=0.1803 
+SDHU阴极搅拌L1-01-2#送风机报警                  nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-3#送风机启停                  nan=0 nunique=2 min=0 max=1 std=0.1803 
+SDHU阴极搅拌L1-01-3#送风机报警                  nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-4#送风机启停                  nan=0 nunique=1 [object]
+SDHU阴极搅拌L1-01-4#送风机报警                  nan=0 nunique=1 [object]
+SDHU阴极搅拌L1-01-5#送风机启停                  nan=0 nunique=1 [object]
+SDHU阴极搅拌L1-01-5#送风机报警                  nan=0 nunique=1 [object]
+SDHU阴极搅拌L1-01-一次回风阀开度                  nan=0 nunique=5 min=0 max=100 std=18.59 
+SDHU阴极搅拌L1-01-一级表冷预冷开度                 nan=0 nunique=80 min=0 max=100 std=18.61 
+SDHU阴极搅拌L1-01-三级后水阀开度                  nan=0 nunique=3553 min=0 max=100 std=29.14 
+SDHU阴极搅拌L1-01-中效压差值                    nan=0 nunique=4951 min=0 max=173.1 std=25.21 
+SDHU阴极搅拌L1-01-中效报警                     nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-二次回风阀开度                  nan=0 nunique=5 min=0 max=77 std=16.32 
+SDHU阴极搅拌L1-01-二级前水阀开度                  nan=0 nunique=1452 min=0 max=100 std=29.26 
+SDHU阴极搅拌L1-01-二级表冷后温度                  nan=0 nunique=1830 min=0 max=25.43 std=3.933 
+SDHU阴极搅拌L1-01-二级表冷后湿度                  nan=0 nunique=7267 min=0 max=97.56 std=20 
+SDHU阴极搅拌L1-01-再热防冻报警                   nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-再生初效报警                   nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-再生排风温度                   nan=0 nunique=4027 min=0 max=58.18 std=11.61 
+SDHU阴极搅拌L1-01-再生排风温度过高报警               nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-再生热水开度                   nan=0 nunique=9470 min=0 max=100 std=38.08 
+SDHU阴极搅拌L1-01-再生蒸汽开度                   nan=0 nunique=7644 min=0 max=100 std=40.88 
+SDHU阴极搅拌L1-01-再生蒸汽高温机械开关报警             nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-再生风机启停                   nan=0 nunique=2 min=0 max=1 std=0.1803 
+SDHU阴极搅拌L1-01-再生风机缺风报警                 nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-再生风机过载报警                 nan=0 nunique=1 min=0 max=0 std=0 CONST
+SDHU阴极搅拌L1-01-再生风温度                    nan=0 nunique=10069 min=0 max=128.4 std=37.14 
+SDHU阴极搅拌L1-01-再生风温度过高报警                nan=0 nunique=1 min=0 max=0 std=0 CONST
+
+=== CONSTANT columns ===
+['SDHU阴极搅拌L1-01-初效报警', 'SDHU阴极搅拌L1-01-开关机', 'SDHU阴极搅拌L1-01-报警复位', 'SDHU阴极搅拌L1-01-本地/远程选择', 'SDHU阴极搅拌L1-01-机组总报警', 'SDHU阴极搅拌L1-01-消防报警', 'SDHU阴极搅拌L1-01-电表通讯报警', 'SDHU阴极搅拌L1-01-相序报警', 'SDHU阴极搅拌L1-01-转轮停转报警', 'SDHU阴极搅拌L1-01-转轮电机过载报警', 'SDHU阴极搅拌L1-01-送风机缺风报警', 'SDHU阴极搅拌L1-01-防火阀报警', 'SDHU阴极搅拌L1-01-高效压差值', 'SDHU阴极搅拌L1-01-高效报警', 'SDHU阴极搅拌L1-01-1#送风机报警', 'SDHU阴极搅拌L1-01-2#送风机报警', 'SDHU阴极搅拌L1-01-3#送风机报警', 'SDHU阴极搅拌L1-01-中效报警', 'SDHU阴极搅拌L1-01-再热防冻报警', 'SDHU阴极搅拌L1-01-再生初效报警', 'SDHU阴极搅拌L1-01-再生排风温度过高报警', 'SDHU阴极搅拌L1-01-再生蒸汽高温机械开关报警', 'SDHU阴极搅拌L1-01-再生风机缺风报警', 'SDHU阴极搅拌L1-01-再生风机过载报警', 'SDHU阴极搅拌L1-01-再生风温度过高报警']

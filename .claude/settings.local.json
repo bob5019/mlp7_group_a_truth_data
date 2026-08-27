@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"d:/Download/file/vscode_file/project1/mlp7_group_a\" && find . -type f -not -path '*/\\\\.git/*' -not -path '*/__pycache__/*' -not -path '*/node_modules/*' | sort)",
+      "Read(//d/Download/file/vscode_file/project1/mlp7_group_a/\\\\*/.git/**)"
+    ]
+  }
+}

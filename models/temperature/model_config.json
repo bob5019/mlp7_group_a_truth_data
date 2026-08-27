@@ -1,0 +1,33 @@
+{
+  "model_type": "MLPRegressor",
+  "model_key": "temperature",
+  "input_dim": 6,
+  "hidden_layers": [
+    30,
+    30
+  ],
+  "output_dim": 1,
+  "activation": "tanh",
+  "weight_init": "xavier_uniform",
+  "bias_init": 0.0,
+  "dtype": "float64",
+  "target": "SDHU阴极搅拌L1-01-送风温度",
+  "input_features": [
+    "SDHU阴极搅拌L1-01-二次回风阀开度",
+    "SDHU阴极搅拌L1-01-三级后水阀开度",
+    "SDHU阴极搅拌L1-01-一次回风阀开度",
+    "SDHU阴极搅拌L1-01-热水再热开度",
+    "SDHU阴极搅拌L1-01-初效压差值",
+    "SDHU阴极搅拌L1-01-中效压差值"
+  ],
+  "output_column": "Predicted Supply Air Temperature",
+  "final_stage": "adam+lbfgs",
+  "adam_train_loss": 0.003274181679066031,
+  "lbfgs_train_loss": 0.0029126077466262385,
+  "random_seed": 42,
+  "train_ratio": 0.8,
+  "test_ratio": 0.2,
+  "validation_ratio": 0.0,
+  "selection_metric": "training_mse",
+  "total_params": 1171
+}

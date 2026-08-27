@@ -1,0 +1,12 @@
+﻿feature,matched_patterns,reason
+flag_comm,flag_,metadata
+flag_stop,flag_,metadata
+flag_startup,flag_,metadata
+flag_alarm,flag_,metadata
+flag_freeze,flag_,metadata
+flag_physical,flag_,metadata
+flag_spike,flag_,metadata
+flag_missing,flag_,metadata
+data_quality_bad,data_quality,metadata
+operating_invalid,operating_invalid,metadata
+bad_data,bad_data,metadata

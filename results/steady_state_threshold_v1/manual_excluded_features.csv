@@ -1,0 +1,15 @@
+﻿feature,reason
+SDHU阴极搅拌L1-01-无功电能电量,manual_or_cumulative_exclude
+SDHU阴极搅拌L1-01-有功电能电量,manual_or_cumulative_exclude
+SDHU阴极搅拌L1-01-视在电能电量,manual_or_cumulative_exclude
+SDHU阴极搅拌L1-01-设定一次回风阀,setpoint_exclude
+SDHU阴极搅拌L1-01-设定二次回风阀,setpoint_exclude
+SDHU阴极搅拌L1-01-设定再生排风温度,setpoint_exclude
+SDHU阴极搅拌L1-01-设定再生风温度,setpoint_exclude
+SDHU阴极搅拌L1-01-设定新风,setpoint_exclude
+SDHU阴极搅拌L1-01-设定新风阀,setpoint_exclude
+SDHU阴极搅拌L1-01-设定温度,setpoint_exclude
+SDHU阴极搅拌L1-01-设定湿度,setpoint_exclude
+SDHU阴极搅拌L1-01-设定表冷后温度,setpoint_exclude
+SDHU阴极搅拌L1-01-设定送风机输出,setpoint_exclude
+SDHU阴极搅拌L1-01-设定风量,setpoint_exclude

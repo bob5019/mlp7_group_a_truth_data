@@ -1,0 +1,99 @@
+{
+  "experiment": "PyTorch reproduction training-strategy ablation (Adam + LBFGS)",
+  "data_file": "D:\\Download\\file\\vscode_file\\project1\\mlp7_group_a\\data\\synthetic_group_a.csv",
+  "data_note": "This is the project's RS-based synthetic dataset, NOT the paper's original NovelAire 32,975 measurements.",
+  "split_indices_file": "D:\\Download\\file\\vscode_file\\project1\\mlp7_group_a\\results\\split_indices.npz",
+  "number_of_samples": 32975,
+  "train_samples": 23082,
+  "validation_samples": 4946,
+  "test_samples": 4947,
+  "seeds": [
+    42
+  ],
+  "input_features": [
+    "Tpi",
+    "omega_pi",
+    "Tri",
+    "omega_ri",
+    "NDW",
+    "vpi",
+    "vri"
+  ],
+  "target_features": [
+    "Tpo",
+    "omega_po"
+  ],
+  "network_structure": {
+    "input_dim": 7,
+    "hidden_layers": [
+      30,
+      30
+    ],
+    "output_dim": 2
+  },
+  "activation": "tanh",
+  "weight_init": "xavier_uniform",
+  "bias_init": 0.0,
+  "dtype": "float64",
+  "adam_parameters": {
+    "learning_rate": 0.001,
+    "epochs": 2000,
+    "batch_size": 256,
+    "weight_decay": 0.0,
+    "early_stopping_patience": 150,
+    "min_delta": 1e-08,
+    "lr_scheduler_factor": 0.5,
+    "lr_scheduler_patience": 50,
+    "lr_scheduler_min_lr": 1e-07
+  },
+  "lbfgs_parameters": {
+    "learning_rate": 0.5,
+    "max_iter": 500,
+    "history_size": 100,
+    "tolerance_grad": 1e-09,
+    "tolerance_change": 1e-12,
+    "line_search_fn": "strong_wolfe"
+  },
+  "adam_continuation_parameters": {
+    "epochs": 500,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "early_stopping_patience": 150,
+    "note": "Second-stage Adam continuation (control for extra training budget). Uses a fresh Adam optimizer at ADAM_LEARNING_RATE and ReduceLROnPlateau; early stopping applies so 'epochs' is a maximum. Not strictly compute-matched to LBFGS — wall-clock time is recorded alongside."
+  },
+  "device": "CPU",
+  "device_str": "auto",
+  "timestamp": "2026-08-20T15:52:50.631333",
+  "fixed_split": true,
+  "shared_scaler": true,
+  "shared_initialization_within_seed": true,
+  "test_used_for_model_selection": false,
+  "original_source_files_modified": false,
+  "pytorch_lbfgs_note": "PyTorch LBFGS != MATLAB trainlm. This ablation concerns the current PyTorch reproduction's Adam+LBFGS strategy, not the paper's MATLAB trainlm two-stage training (the paper has no Adam+LBFGS two-stage training).",
+  "delta_rmse_summary": {
+    "Tpo": {
+      "n_seeds": 1,
+      "n_lbfgs_improved": 1,
+      "n_lbfgs_not_improved": 0,
+      "delta_rmse_lbfgs_mean": 0.0002828061602244969,
+      "delta_rmse_lbfgs_std": null,
+      "n_extra_adam_improved": 0,
+      "n_extra_adam_not_improved": 1,
+      "delta_rmse_extra_adam_mean": -0.0005848379720762194,
+      "delta_rmse_extra_adam_std": null,
+      "n_lbfgs_better_than_extra_adam": 1
+    },
+    "omega_po": {
+      "n_seeds": 1,
+      "n_lbfgs_improved": 1,
+      "n_lbfgs_not_improved": 0,
+      "delta_rmse_lbfgs_mean": 7.576774701511038e-05,
+      "delta_rmse_lbfgs_std": null,
+      "n_extra_adam_improved": 0,
+      "n_extra_adam_not_improved": 1,
+      "delta_rmse_extra_adam_mean": -0.00022628282910552334,
+      "delta_rmse_extra_adam_std": null,
+      "n_lbfgs_better_than_extra_adam": 1
+    }
+  }
+}

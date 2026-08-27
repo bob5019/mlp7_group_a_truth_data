@@ -1,0 +1,22 @@
+{
+  "model_type": "MLP-7",
+  "group": "A",
+  "input_dim": 7,
+  "hidden_layers": [
+    30,
+    30
+  ],
+  "output_dim": 2,
+  "activation": "tanh",
+  "weight_init": "xavier_uniform",
+  "bias_init": 0.0,
+  "dtype": "float64",
+  "final_stage": "adam",
+  "adam_val_loss": 0.00011847257307780105,
+  "lbfgs_val_loss": 0.00011847355778348309,
+  "random_seed": 42,
+  "train_ratio": 0.7,
+  "validation_ratio": 0.15,
+  "test_ratio": 0.15,
+  "total_params": 1232
+}

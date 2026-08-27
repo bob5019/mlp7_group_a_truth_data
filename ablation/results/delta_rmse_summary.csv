@@ -1,0 +1,3 @@
+target,n_seeds,n_lbfgs_improved,n_lbfgs_not_improved,delta_rmse_lbfgs_mean,delta_rmse_lbfgs_std,n_extra_adam_improved,n_extra_adam_not_improved,delta_rmse_extra_adam_mean,delta_rmse_extra_adam_std,n_lbfgs_better_than_extra_adam
+Tpo,1,1,0,0.0002828061602244969,,0,1,-0.0005848379720762194,,1
+omega_po,1,1,0,7.576774701511038e-05,,0,1,-0.00022628282910552334,,1

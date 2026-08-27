@@ -1,0 +1,3 @@
+model_group,model_name,target,evaluation_dataset,paper_rmse,reproduced_rmse,rmse_absolute_difference,rmse_relative_difference_percent,paper_r2,reproduced_r2,r2_absolute_difference,final_training_stage,random_seed
+Group_A,MLP-7,Tpo,test,0.2017,0.16336398547955533,0.03833601452044466,19.006452414697403,0.9994,0.9986983012512728,0.0007016987487271642,adam,42
+Group_A,MLP-7,omega_po,test,0.0663,0.05530431303847687,0.01099568696152313,16.584746548300348,0.9997,0.999634965090107,6.503490989306915e-05,adam,42

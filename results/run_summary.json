@@ -1,0 +1,86 @@
+{
+  "models": [
+    {
+      "model_key": "temperature",
+      "architecture": "6-30-30-1",
+      "train_samples": 19612,
+      "test_samples": 4904,
+      "final_stage": "adam+lbfgs",
+      "metrics_train": [
+        {
+          "dataset": "train",
+          "target": "SDHU阴极搅拌L1-01-送风温度",
+          "MSE": 0.6195764004145699,
+          "RMSE": 0.7871317554352447,
+          "R2": 0.991457054487853,
+          "MAE": 0.45195862256658487,
+          "MaxAE": 8.402114061472751,
+          "MBE": 0.0014559465536574721,
+          "RE_mean": -0.0005235951192049602,
+          "RE_std": 0.02378133800482997
+        }
+      ],
+      "metrics_test": [
+        {
+          "dataset": "test",
+          "target": "SDHU阴极搅拌L1-01-送风温度",
+          "MSE": 0.7614088834968176,
+          "RMSE": 0.8725874646686242,
+          "R2": 0.9891843736186757,
+          "MAE": 0.4802873341010639,
+          "MaxAE": 8.365417351561362,
+          "MBE": -0.012288622056519899,
+          "RE_mean": -0.0009777914559886804,
+          "RE_std": 0.026380403277764974
+        }
+      ],
+      "model_dir": "D:\\Download\\file\\vscode_file\\project1\\mlp7_group_a\\models\\temperature",
+      "training_time_seconds": 726.8444716930389
+    },
+    {
+      "model_key": "humidity",
+      "architecture": "8-30-30-1",
+      "train_samples": 19612,
+      "test_samples": 4904,
+      "final_stage": "adam+lbfgs",
+      "metrics_train": [
+        {
+          "dataset": "train",
+          "target": "SDHU阴极搅拌L1-01-送风湿度",
+          "MSE": 0.12488007832716241,
+          "RMSE": 0.3533837550414031,
+          "R2": 0.9977262829183319,
+          "MAE": 0.22929474525018387,
+          "MaxAE": 4.019847864314519,
+          "MBE": 0.0003790217009947179,
+          "RE_mean": -0.0009892922836861253,
+          "RE_std": 0.033067961362984316
+        }
+      ],
+      "metrics_test": [
+        {
+          "dataset": "test",
+          "target": "SDHU阴极搅拌L1-01-送风湿度",
+          "MSE": 0.1425271714761403,
+          "RMSE": 0.3775277095474454,
+          "R2": 0.9974137845303421,
+          "MAE": 0.2456388394619474,
+          "MaxAE": 2.672136771117895,
+          "MBE": -0.005747922762640255,
+          "RE_mean": -0.0016651478157247367,
+          "RE_std": 0.035380326168305484
+        }
+      ],
+      "model_dir": "D:\\Download\\file\\vscode_file\\project1\\mlp7_group_a\\models\\humidity",
+      "training_time_seconds": 965.0893113613129
+    }
+  ],
+  "random_seed": 42,
+  "data_file": "results/steady_state_threshold_v1/industrial_data_steady_train.csv",
+  "train_samples": 19612,
+  "test_samples": 4904,
+  "internal_validation_used": false,
+  "test_isolation": "test indices are passed only to post-training evaluation",
+  "total_time_seconds": 1705.7519266605377,
+  "device_used": "CPU"
+}
